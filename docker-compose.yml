@@ -63,7 +63,7 @@ services:
       data-network:
         aliases: [nodeworkersyncelastic_host]
 
-  # NODE MCP: entrypoint _mcp.js (Tools). Porta publicada: o harness de IA (agente) conecta em /mcp
+  # NODE MCP: entrypoint _mcp.js (Tools). Porta publicada: o harness (Claude Code, Cursor...) conecta em /mcp
   nodemcp-container:
     <<: *node
     command: node _mcp.js --transport=http --port=3003
