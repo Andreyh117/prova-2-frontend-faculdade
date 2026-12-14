@@ -5,7 +5,7 @@
 | Integrante | Nome | RA | GitHub | O que fez |
 | --- | --- | --- | --- | --- |
 | 1 | Andreyh Rodrigues de Souza | 6325231 | https://github.com/Andreyh117 | Arquitetura (Docker, redes, 5 entrypoints), API e frontend |
-| 2 | Grazielli Monteiro | 6325165 | https://github.com/grazykkj | PREENCHER (uma linha) |
+| 2 | Grazielli Monteiro | 6325165 | https://github.com/grazykkj | Telas React: login/cadastro, perfil, foto (upload com preview) e endereços |
 | 3 | Fábio Panosian | 6325250 | https://github.com/fabiopanosian-droid | PREENCHER (uma linha) |
 | 4 | Lucas José Rocha | 6325123 | https://github.com/Crocodiles128 | PREENCHER (uma linha) |
 
