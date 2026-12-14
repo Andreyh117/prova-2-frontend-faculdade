@@ -160,7 +160,7 @@ curl -s http://localhost:3003/mcp \
   "data": [ { "id": 2, "name": "Alice Souza", "email": "alice.souza@example.com", "picture": null, "...": "..." } ] }
 ```
 
-**Pergunta feita à IA** (Claude Code conectado com `claude mcp add --transport http faculdade http://localhost:3003/mcp`):
+**Pergunta feita à IA** (harness de IA conectado ao MCP em `http://localhost:3003/mcp`, transporte http):
 
 > O que falaram no chat da sala de Desenvolvimento Web?
 
