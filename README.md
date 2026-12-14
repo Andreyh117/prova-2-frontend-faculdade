@@ -5,8 +5,8 @@
 | Integrante | Nome | RA | GitHub | O que fez |
 | --- | --- | --- | --- | --- |
 | 1 | Andreyh Rodrigues de Souza | 6325231 | https://github.com/Andreyh117 | Arquitetura (Docker, redes, 5 entrypoints), API e frontend |
-| 2 | PREENCHER NOME COMPLETO | PREENCHER | https://github.com/PREENCHER | PREENCHER (uma linha) |
-| 3 | PREENCHER NOME COMPLETO | PREENCHER | https://github.com/PREENCHER | PREENCHER (uma linha) |
+| 2 | Grazielli Monteiro | 6325165 | https://github.com/grazkkj | PREENCHER (uma linha) |
+| 3 | Fábio Panosian | 6325250 | https://github.com/fabiopanosian-droid | PREENCHER (uma linha) |
 | 4 | PREENCHER NOME COMPLETO | PREENCHER | https://github.com/PREENCHER | PREENCHER (uma linha) |
 
 ## Tema
